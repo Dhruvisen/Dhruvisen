@@ -53,13 +53,3 @@ Building production-ready AI systems with Large Language Models, Retrieval-Augme
 | **RAG_DOC_ENGIN** | Document RAG engine for intelligent search & retrieval | `Python` `RAG` | [Repo ↗](https://github.com/Dhruvisen/RAG_DOC_ENGIN) |
 | **Pathology Report AI Extractor** | Automated medical lab report extraction & range flagging | `Gemini-1.5-Flash` `Django` `MySQL` | *Production (Bluepixel)* |
 | **Real-Time Face Attendance** | Live video facial recognition & automated CSV logging | `Python` `OpenCV` `Face Recognition` | *Completed* |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Dhruvi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhruvisen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07090f&title_color=7c9bff&icon_color=c084fc&text_color=eef1f8)
-
-</div>
